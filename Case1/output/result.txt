@@ -1,0 +1,16 @@
+CASE 1: SHOPPING DATA ANALYSIS
+
+CUSTOMER ANALYSIS
+Total customers: 6
+
+TRANSACTION ANALYSIS
+Total transactions: 4
+Successful transactions: 3
+Total revenue: Rs. 10,295
+
+REVIEW ANALYSIS
+Total reviews: 6
+Positive reviews: 4
+Negative reviews: 2
+
+STATUS: Successfully executed using Python.

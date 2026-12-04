@@ -1,0 +1,20 @@
+CASE 3: RETAIL DATA PROCESSING USING APACHE HIVE
+
+1. Total number of records: 7
+
+2. Total sales: Rs. 131500
+
+3. Sales by region:
+East: Rs. 3000
+North: Rs. 3500
+South: Rs. 85000
+West: Rs. 40000
+
+4. Sales by category:
+Clothing: Rs. 3500
+Electronics: Rs. 120000
+Footwear: Rs. 8000
+
+5. Total quantity sold: 15
+
+STATUS: All Hive queries executed successfully.

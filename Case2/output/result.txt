@@ -1,0 +1,12 @@
+CASE 2: SALES DATA PROCESSING USING APACHE PIG
+
+Total input records: 7
+Filtered records: 3
+
+PRODUCTS WITH SALES ABOVE Rs. 10000:
+
+101, Mobile, Electronics, Rs. 25000
+103, Laptop, Electronics, Rs. 55000
+105, Watch, Accessories, Rs. 15000
+
+STATUS: Successfully executed using Apache Pig 0.18.0.

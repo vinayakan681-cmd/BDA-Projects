@@ -1,0 +1,6 @@
+[
+  {"transaction_id": 1, "customer_id": "C101", "amount": 2500, "status": "SUCCESS"},
+  {"transaction_id": 2, "customer_id": "C102", "amount": 3000, "status": "SUCCESS"},
+  {"transaction_id": 3, "customer_id": "C103", "amount": 4795, "status": "SUCCESS"},
+  {"transaction_id": 4, "customer_id": "C104", "amount": 2000, "status": "FAILED"}
+]

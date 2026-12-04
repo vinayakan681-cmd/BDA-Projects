@@ -1,0 +1,14 @@
+CASE 5: DISTRIBUTED TELECOM CDR ARCHIVAL & LOG ANALYTICS
+
+Total input call records: 16
+
+DROPPED CALLS BY TOWER:
+
+TWR101: 4
+TWR310: 5
+
+Total dropped calls: 9
+
+Number of reducers: 2
+
+STATUS: Successfully executed using Hadoop MapReduce.
