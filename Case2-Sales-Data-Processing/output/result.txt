@@ -1,6 +1,6 @@
 CASE 2: SALES DATA PROCESSING USING APACHE PIG
 
-Total input records: 7
+Total input records: 6
 Filtered records: 3
 
 PRODUCTS WITH SALES ABOVE Rs. 10000:

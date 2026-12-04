@@ -23,11 +23,11 @@ To process supermarket sales data using Apache Pig and filter products with sale
 ## 5. Execution
 Run the following commands:
 
-cd ~/BDA/Case2
+cd ~/BDA/Case2-Sales-Data-Processing
 pig -x local sales.pig
 
 ## 6. Results
-- Total input records: 7
+- Total input records: 6
 - Filtered records: 3
 - Mobile: Rs. 25,000
 - Laptop: Rs. 55,000
