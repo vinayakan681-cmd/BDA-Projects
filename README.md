@@ -45,6 +45,7 @@ Each case study contains its source code, input dataset, output results and indi
 sudo apt update
 sudo apt install openjdk-17-jdk python3 python3-pip wget tar -y
 ```
+```
 ### 2. Install Big Data Tools
 
 Download and install:
